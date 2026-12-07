@@ -3,7 +3,7 @@ from pyspark.sql.types import StructType, StructField, StringType, IntegerType, 
 import pyspark.sql.functions as F
 from datetime import datetime
 import os
-
+  
 # COMMAND ----------
 
 catalogname = "thanush_project"
